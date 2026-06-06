@@ -1,6 +1,54 @@
-In this project, let's build an **Emoji Game** by applying the concepts we have learned till now.
+# Emoji Game 🎮
 
-### Refer to the image below:
+A fun, vibrant, and interactive memory-based card game built with React.js. The objective is simple but challenging: click on unique emojis without repeating any! Every time you click an emoji, the entire grid shuffles, testing your memory, focus, and speed.
+
+## 🚀 Live Demo
+[Add your hosted live link here, e.g., Vercel or GitHub Pages link]
+
+---
+
+## 🕹️ How to Play
+1. The game starts with a score of **0** and a grid of 12 random emojis.
+2. Click on any emoji to earn **1 point**.
+3. Once clicked, the entire grid shuffles randomly.
+4. **The Catch:** You must remember which emojis you have already clicked. If you click a previously selected emoji, the game ends!
+5. Win the game by successfully clicking all **12 unique emojis** without a single duplicate.
+
+---
+
+## 🛠️ Tech Stack
+
+This project was built using modern front-end web technologies:
+
+* **Framework:** [React.js](https://react.dev/) (Functional Components)
+* **Styling:** CSS3 (Flexbox & Custom Layouts for fully responsive design)
+* **Icons & Assets:** Custom high-quality Emoji assets
+* **State Management:** React Component State (`useState`)
+* **Environment:** Node.js
+
+---
+
+## ✨ Key Features
+* **Dynamic Shuffling Logic:** Utilizes a randomized sorting algorithm to shuffle the cards seamlessly after every click.
+* **Score Tracking:** Real-time updates for both your **Current Score** and your **Top Score** (persisted across multiple attempts in the session).
+* **Responsive Game Over / Win Screens:** Displays a modal card indicating whether you successfully cleared the game or lost, along with your final score and a "Play Again" reset mechanic.
+* **Responsive Design:** Optimized for smooth gameplay across devices—smartphones, tablets, and desktops.
+
+---
+
+## 📁 Project Structure
+
+```text
+emojiGame/
+├── public/                 # Static assets (images, favicon, index.html)
+└── src/
+    ├── components/         # Reusable UI Components
+    │   ├── EmojiCard       # Individual clickable emoji component
+    │   ├── EmojiGame       # Core game controller & layout logic
+    │   ├── NavBar          # Scoreboard and header navigation
+    │   └── WinOrLoseCard   # Game result status screen
+    ├── App.js              # Root application component
+    └── index.js            # Application entry point
 
 <br/>
 <div style="text-align: center;">
