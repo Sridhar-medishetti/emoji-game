@@ -1,0 +1,40 @@
+/* Write your code here. */
+.emoji-item {
+  margin: 12px;
+}
+
+.emoji-btn {
+  background-color: #ffffff33;
+  border: 1px solid #ffffff30;
+  border-radius: 16px;
+  width: 120px;
+  height: 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.2s ease-in-out;
+}
+
+.emoji-btn:hover {
+  transform: scale(1.05);
+  background-color: #ffffff55;
+}
+
+.emoji-icon {
+  width: 80px;
+  height: 80px;
+}
+
+@media screen and (max-width: 576px) {
+  .emoji-btn {
+    width: 90px;
+    height: 90px;
+  }
+  
+  .emoji-icon {
+    width: 60px;
+    height: 60px;
+  }
+}

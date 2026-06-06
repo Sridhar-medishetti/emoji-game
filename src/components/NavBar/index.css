@@ -1,0 +1,52 @@
+/* Write your code here. */
+.nav-bar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff33;
+  padding: 16px 48px;
+  border-bottom: 1px solid #ffffff30;
+}
+
+.logo-title-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  width: 48px;
+  height: 48px;
+  margin-right: 12px;
+}
+
+.logo-title {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.scores-container {
+  display: flex;
+  align-items: center;
+}
+
+.score-text {
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0px 16px;
+}
+
+@media screen and (max-width: 576px) {
+  .nav-bar-container {
+    padding: 16px 20px;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .score-text {
+    font-size: 16px;
+    margin: 0px 8px;
+  }
+}
