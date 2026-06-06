@@ -2,10 +2,7 @@
 
 A fun, vibrant, and interactive memory-based card game built with React.js. The objective is simple but challenging: click on unique emojis without repeating any! Every time you click an emoji, the entire grid shuffles, testing your memory, focus, and speed.
 
-## 🚀 Live Demo
-[Add your hosted live link here, e.g., Vercel or GitHub Pages link]
 
----
 
 ## 🕹️ How to Play
 1. The game starts with a score of **0** and a grid of 12 random emojis.
